@@ -129,7 +129,7 @@ a.btn { text-decoration: none; display: inline-block; }
 /* Publications */
 .pubgroup { margin: 0 0 0.9rem; font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
 .pubs { list-style: none; padding: 0; margin: 0 0 2rem; display: grid; gap: 1.1rem; }
-.pubs li { display: grid; grid-template-columns: 3.5rem minmax(0, 1fr); gap: 1rem; }
+.pubs li { display: grid; grid-template-columns: 5.25rem minmax(0, 1fr); gap: 1rem; }
 .pubs .yr { color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; }
 .pubs .t { font-weight: 600; display: block; line-height: 1.45; }
 .pubs .a, .pubs .v { display: block; font-size: 0.92rem; }
