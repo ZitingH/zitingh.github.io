@@ -12,10 +12,10 @@
     });
   }
 
-  // On the Home page, underline Home / Research / Education for the section in view
+  // On the Home page, keep Home underlined (Research/Education links were removed from the menu)
   if (document.body.getAttribute("data-page") !== "home") return;
   var links = Array.prototype.slice.call(document.querySelectorAll(".topnav nav a[data-sec]"));
-  var ids = ["home", "research", "education"];
+  var ids = ["home"];
   function onScroll() {
     var y = window.scrollY + 90, current = "home";
     ids.forEach(function (id) { var el = document.getElementById(id); if (el && el.offsetTop <= y) current = id; });

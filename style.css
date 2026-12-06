@@ -165,3 +165,6 @@ footer .inner { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; justify-conten
   .dated.news li { grid-template-columns: 1.6rem minmax(0, 1fr); column-gap: 0.6rem; }
   .dated.news li > span:last-child { grid-column: 2; }
 }
+/* Publications: type headings (Work in progress / Peer-reviewed / Reports) above topic labels */
+.pubtype { font-size: 1.2rem; font-weight: 600; margin: 2.2rem 0 1rem; padding-bottom: 0.35rem; border-bottom: 1px solid var(--rule); }
+h2 + .pubtype { margin-top: 0.5rem; }
